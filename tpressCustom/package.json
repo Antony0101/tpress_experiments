@@ -1,0 +1,21 @@
+{
+  "name": "tpresscustom",
+  "version": "1.0.0",
+  "main": "build.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "antony0101",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "esbuild": "^0.27.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0",
+    "express": "^5.1.0",
+    "typed-html": "^3.0.1"
+  }
+}

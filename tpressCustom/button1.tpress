@@ -1,0 +1,15 @@
+------------
+console.log("Button component loaded");
+const onButtonClick = function() {
+    console.log("Button was clicked!");
+  alert("Button clicked!");
+}
+console.log(onButtonClick);
+-----------
+export default function Button() {
+  return (
+    <button hello="hello" onclick="window.Button1.onButtonClick()" className="button primary">
+      Click Me
+    </button>
+  );
+}
